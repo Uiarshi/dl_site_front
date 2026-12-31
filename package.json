@@ -1,18 +1,19 @@
 {
-  "name": "download_file",
+  "name": "fixdl-front",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "npx tailwindcss -i ./input/input.css -o ./css/style.css --watch"
+    "dev": "npx tailwindcss -i ./input/input.css -o ./css/style.css --watch",
+    "build": "npx tailwindcss -i ./input/input.css -o ./css/style.css --minify"
   },
   "keywords": [],
-  "author": "",
+  "author": "Arshi (Uiarshi)",
   "license": "ISC",
-  "description": "",
+  "description": "Static front end for the FixDL software download portal (HTML, Tailwind CSS, jQuery).",
   "devDependencies": {
     "tailwindcss": "^3.4.4",
     "jquery": "^3.7.1",
     "normalize.css": "^8.0.1"
-  }
+  },
+  "private": true
 }
